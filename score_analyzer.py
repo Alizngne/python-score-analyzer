@@ -1,5 +1,9 @@
-Project_name = "Score Analyzer"
+project_name = "Score Analyzer"
 version = 1
+minimum_score = 0
+maximum_score = 100
 
-print(Project_name)
+print(project_name)
 print(version)
+print(minimum_score)
+print(maximum_score)
